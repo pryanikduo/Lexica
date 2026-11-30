@@ -1,0 +1,12 @@
+[
+  { "id": 1, "word": "break the ice", "translation": "растопить лёд, начать разговор", "example": "He told a joke to break the ice." },
+  { "id": 2, "word": "piece of cake", "translation": "проще простого", "example": "The exam was a piece of cake." },
+  { "id": 3, "word": "once in a blue moon", "translation": "очень редко", "example": "We eat out once in a blue moon." },
+  { "id": 4, "word": "under the weather", "translation": "неважно себя чувствовать", "example": "I'm feeling a bit under the weather today." },
+  { "id": 5, "word": "hit the books", "translation": "засесть за учёбу", "example": "I have to hit the books tonight." },
+  { "id": 6, "word": "spill the beans", "translation": "выболтать секрет", "example": "Don't spill the beans about the surprise party." },
+  { "id": 7, "word": "call it a day", "translation": "закончить работу на сегодня", "example": "It's late, let's call it a day." },
+  { "id": 8, "word": "cost an arm and a leg", "translation": "стоить огромных денег", "example": "That phone costs an arm and a leg." },
+  { "id": 9, "word": "the ball is in your court", "translation": "теперь твой ход", "example": "I've made my offer, so the ball is in your court." },
+  { "id": 10, "word": "on the same page", "translation": "понимать друг друга, быть согласными", "example": "Let's make sure we are all on the same page." }
+]
