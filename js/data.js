@@ -5,7 +5,7 @@ const PROGRESS_KEY = 'lexica-progress';
 
 // Возвращает массив слов из words.json
 async function getWords() {
-  const response = await fetch('data/words.json');
+  const response = await fetch('data/data.json');
   if (!response.ok) {
     throw new Error('Could not load words: ' + response.status);
   }
