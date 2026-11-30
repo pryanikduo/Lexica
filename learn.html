@@ -3,8 +3,9 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Lexica</title>
+        <title>Learn words — Lexica</title>
         <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/learn.css">
     </head>
     <body>
         <header class="site-header">
@@ -12,20 +13,63 @@
                 <h1>Lexica</h1>
             </div>
             <div class="dropdown-menu">
-                <ul class="dropdown-list">
-                    <li><a href="index.html">Home <img src="images/главная.svg" alt=""></a></li>
-                    <li><a href="#">Learn words <img src="images/главная.svg" alt=""></a></li>
-                    <li><a href="#">Topics <img src="images/главная.svg" alt=""></a></li>
-                    <li><a href="#">About us <img src="images/о нас.svg" alt=""></a></li>
-                </ul>
-                <button class="dropdown-icon" id="menu-btn" aria-label="Menu" aria-expanded="false">
+                <button class="dropdown-icon" id="menu-btn">
                     <svg class="icon" width="30" height="30" viewBox="0 0 30 30">
-                        <path d="M 3 7 A 1.0001 1.0001 0 1 0 3 9 L 27 9 A 1.0001 1.0001 0 1 0 27 7 L 3 7 z M 3 14 A 1.0001 1.0001 0 1 0 3 16 L 27 16 A 1.0001 1.0001 0 1 0 27 14 L 3 14 z M 3 21 A 1.0001 1.0001 0 1 0 3 23 L 27 23 A 1.0001 1.0001 0 1 0 27 21 L 3 21 z"/>
+                        <path d="M 3 7 A 1.0001 1.0001 
+                        0 1 0 3 9 L 27 9 A 1.0001 1.0001 
+                        0 1 0 27 7 L 3 7 z M 3 14 A 1.0001 1.0001 0 1 0 3 16 L 27 16 A 
+                        1.0001 1.0001 0 1 0 27 14 L 3 14 z M 3 21 A 1.0001 1.0001 
+                        0 1 0 3 23 L 27 23 A 1.0001 1.0001 0 1 0 27 21 L 3 21 z"/>
                     </svg>
                 </button>
+                <ul class="dropdown-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="learn.html">Learn words</a></li>
+                    <li><a href="#">Topics</a></li>
+                    <li><a href="#">About us</a></li>
+                </ul>
             </div>
         </header>
-        
+
+        <main class="learn">
+
+            <p class="progress" id="progress">Learned 0 of 20</p>
+
+            <section class="study" id="study">
+
+                <div class="card" id="card" role="button" tabindex="0" aria-label="Flip the card">
+                    <div class="card-inner">
+
+                        <div class="card-face card-front">
+                            <img class="card-image" id="card-image" src="" alt="">
+                            <p class="card-word" id="card-word">break the ice</p>
+                            <p class="card-hint">Tap to flip</p>
+                        </div>
+
+                        <div class="card-face card-back">
+                            <p class="card-translation" id="card-translation">растопить лёд, начать разговор</p>
+                            <p class="card-example" id="card-example">He told a joke to break the ice.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="answer-buttons hidden" id="answer-buttons">
+                    <button class="again-btn" id="again-btn">Again</button>
+                    <button class="learned-btn" id="learned-btn">Learned</button>
+                </div>
+
+            </section>
+
+            <section class="result hidden" id="result">
+                <h2>All words learned!</h2>
+                <p id="result-count">Words learned: 20</p>
+                <p id="result-hard">Hardest words: —</p>
+                <button class="learned-btn" id="restart-btn">Start over</button>
+            </section>
+
+        </main>
+
         <script src="js/app.js"></script>
     </body>
 </html>
