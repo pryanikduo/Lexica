@@ -1,190 +1,61 @@
 /* ===== Страница с карточками ===== */
-
-.learn {
-  max-width: 28rem;
-  margin: 0 auto;
-  padding: 1.5rem 1rem 3rem;
-  text-align: center;
-}
-
-.progress {
-  margin: 0 0 1rem;
-  color: var(--color-muted);
-}
+.learn { max-width: 28rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; text-align: center; }
+.progress { margin: 0 0 1rem; color: var(--color-muted); }
 
 /* ===== Карточка ===== */
-.card {
-  width: 100%;
-  height: 22rem;
-  perspective: 1000px;    
-  cursor: pointer;
-}
-
-.card:focus-visible {
-  outline: 3px solid var(--color-accent);
-  outline-offset: 4px;
-  border-radius: var(--radius);
-}
-
-.card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  transform-style: preserve-3d;
-  transition: transform 0.6s;
-}
-
-.card.flipped .card-inner {
-  transform: rotateY(180deg);
-}
-
+.card { width: 100%; height: 22rem; perspective: 1000px; cursor: pointer; }
+.card:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 4px; border-radius: var(--radius); }
+.card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.6s; }
+.card.flipped .card-inner { transform: rotateY(180deg); }
 .card-face {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  padding: 1.5rem;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  box-shadow: 0 8px 24px rgba(27, 42, 65, 0.1);
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;   /* для Safari */
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 1rem; padding: 1.5rem;
+  overflow: hidden; background: var(--color-surface); border: 1px solid var(--color-border);
+  border-radius: var(--radius); box-shadow: 0 8px 24px rgba(27, 42, 65, 0.1);
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
 }
-
-.card-back {
-  transform: rotateY(180deg);
-}
-
-.card-image {
-  width: 100%;
-  max-height: 55%;
-  object-fit: cover;
-  border-radius: 8px;
-}
-
-.card-word {
-  margin: 0;
-  font-family: var(--font-heading);
-  font-size: 2rem;
-  line-height: 1.2;
-}
-
-.card-hint {
-  margin: 0;
-  font-size: 0.9rem;
-  color: var(--color-muted);
-}
-
+.card-back { transform: rotateY(180deg); }
+.card-image { display: block; width: 100%; max-height: 55%; object-fit: cover; border-radius: 8px; }
+.card-word { margin: 0; font-family: var(--font-heading); font-size: 2rem; line-height: 1.2; }
+.card-hint { margin: 0; font-size: 0.9rem; color: var(--color-muted); }
 .card-translation {
-  margin: 0;
-  font-family: var(--font-heading);
-  font-size: 1.6rem;
-  line-height: 1.3;
-  color: var(--color-accent);
+  flex: 0 0 auto; margin: 0; font-family: var(--font-heading);
+  font-size: 1.6rem; line-height: 1.3; color: var(--color-accent);
 }
-
-.card-example {
-  margin: 0;
-  color: var(--color-muted);
-  font-style: italic;
-}
+.card-example-image { display: block; width: 100%; max-height: 72%; object-fit: contain; border-radius: 8px; }
 
 /* ===== Кнопки ответа ===== */
-.answer-buttons {
-  display: flex;
-  gap: 0.75rem;
-  margin-top: 1.5rem;
+.answer-buttons { display: flex; gap: 0.75rem; margin-top: 1.5rem; }
+.answer-buttons button { flex: 1; }
+.again-btn, .learned-btn {
+  padding: 0.85rem 1.25rem; border-radius: var(--radius); font: inherit;
+  font-size: 1.05rem; font-weight: 600; color: var(--color-text);
+  cursor: pointer; transition: background 0.15s;
 }
-
-.answer-buttons button {
-  flex: 1;
-}
-
-.again-btn,
-.learned-btn {
-  padding: 0.85rem 1.25rem;
-  border-radius: var(--radius);
-  font: inherit;
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--color-text);
-  cursor: pointer;
-  transition: background 0.15s;
-}
-
-.again-btn {
-  background: var(--color-surface);
-  border: 2px solid var(--color-border);
-}
-
-.again-btn:hover {
-  background: var(--color-bg);
-}
-
-.learned-btn {
-  background: var(--color-highlight);
-  border: 2px solid var(--color-highlight);
-}
-
-.learned-btn:hover {
-  background: var(--color-highlight-hover);
-  border-color: var(--color-highlight-hover);
-}
-
-.again-btn:focus-visible,
-.learned-btn:focus-visible {
-  outline: 3px solid var(--color-accent);
-  outline-offset: 2px;
-}
+.again-btn { background: var(--color-surface); border: 2px solid var(--color-border); }
+.again-btn:hover { background: var(--color-bg); }
+.learned-btn { background: var(--color-highlight); border: 2px solid var(--color-highlight); }
+.learned-btn:hover { background: var(--color-highlight-hover); border-color: var(--color-highlight-hover); }
+.again-btn:focus-visible, .learned-btn:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
 
 /* ===== Экран результата ===== */
-.result {
-  padding: 2rem 1rem;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-}
+.result { padding: 2rem 1rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); }
+.result h2 { margin: 0 0 1rem; font-family: var(--font-heading); }
+.result p { margin: 0 0 0.5rem; }
+.result button { margin-top: 1rem; }
 
-.result h2 {
-  margin: 0 0 1rem;
-  font-family: var(--font-heading);
-}
-
-.result p {
-  margin: 0 0 0.5rem;
-}
-
-.result button {
-  margin-top: 1rem;
-}
-
-/* ===== Десктоп ===== */
+/* ===== Адаптивность ===== */
 @media (min-width: 768px) {
-  .learn {
-    padding-top: 3rem;
-  }
-
-  .card {
-    height: 24rem;
-  }
-
-  .card-word {
-    font-size: 2.4rem;
-  }
+  .learn { padding-top: 3rem; }
+  .card { height: 24rem; }
+  .card-word { font-size: 2.4rem; }
 }
-
+@media (max-width: 360px) {
+  .card { height: 21rem; }
+  .card-face { padding: 1.1rem; }
+  .card-translation { font-size: 1.35rem; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .card-inner,
-  .again-btn,
-  .learned-btn {
-    transition: none;
-  }
+  .card-inner, .again-btn, .learned-btn { transition: none; }
 }
-
-.hidden {
-  display: none !important;
-}
+.hidden { display: none !important; }
