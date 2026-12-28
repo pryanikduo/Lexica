@@ -1,12 +1,68 @@
 [
-  { "id": 1, "word": "break the ice", "translation": "растопить лёд, начать разговор", "example": "He told a joke to break the ice." },
-  { "id": 2, "word": "piece of cake", "translation": "проще простого", "example": "The exam was a piece of cake." },
-  { "id": 3, "word": "once in a blue moon", "translation": "очень редко", "example": "We eat out once in a blue moon." },
-  { "id": 4, "word": "under the weather", "translation": "неважно себя чувствовать", "example": "I'm feeling a bit under the weather today." },
-  { "id": 5, "word": "hit the books", "translation": "засесть за учёбу", "example": "I have to hit the books tonight." },
-  { "id": 6, "word": "spill the beans", "translation": "выболтать секрет", "example": "Don't spill the beans about the surprise party." },
-  { "id": 7, "word": "call it a day", "translation": "закончить работу на сегодня", "example": "It's late, let's call it a day." },
-  { "id": 8, "word": "cost an arm and a leg", "translation": "стоить огромных денег", "example": "That phone costs an arm and a leg." },
-  { "id": 9, "word": "the ball is in your court", "translation": "теперь твой ход", "example": "I've made my offer, so the ball is in your court." },
-  { "id": 10, "word": "on the same page", "translation": "понимать друг друга, быть согласными", "example": "Let's make sure we are all on the same page." }
+  {
+    "id": 1,
+    "word": "freak out",
+    "translation": "взбеситься, запаниковать",
+    "exampleImage": "images/examples/freak_out.jpg"
+  },
+  {
+    "id": 2,
+    "word": "figure out",
+    "translation": "понять, разобраться",
+    "exampleImage": "images/examples/figure_out.jpg"
+  },
+  {
+    "id": 3,
+    "word": "run away",
+    "translation": "убежать",
+    "exampleImage": "images/examples/run_away.jpg"
+  },
+  {
+    "id": 4,
+    "word": "stay put",
+    "translation": "оставаться на месте",
+    "exampleImage": "images/examples/stay_put.jpg"
+  },
+  {
+    "id": 5,
+    "word": "rub it in ",
+    "translation": "сыпать соль на рану",
+    "exampleImage": "images/examples/rub_it_in.jpg"
+  },
+  {
+    "id": 6,
+    "word": "call shotgun",
+    "translation": "занять переднее место",
+    "exampleImage": "images/examples/call_shotgun.jpg"
+  },
+  {
+    "id": 7,
+    "word": "keep tabs on",
+    "translation": "следить, держать под контролем",
+    "exampleImage": "images/examples/keep_tabs_on.jpg"
+  },
+  {
+    "id": 8,
+    "word": "sit out",
+    "translation": "пропустить, не участвовать",
+    "exampleImage": "images/examples/sit_out.jpg"
+  },
+  {
+    "id": 9,
+    "word": "call it a night",
+    "translation": "закругляться",
+    "exampleImage": "images/examples/call_it_a_night.jpg"
+  },
+  {
+    "id": 10,
+    "word": "rat out",
+    "translation": "сдать кого-то",
+    "exampleImage": "images/examples/rat_out.jpg"
+  },
+  {
+    "id": 11,
+    "word": "chip in",
+    "translation": "скинуться",
+    "exampleImage": "images/examples/chip_in.jpg"
+  }
 ]
